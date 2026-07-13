@@ -1,0 +1,3 @@
+# AI Prompt 
+
+Design a unique, responsive HTML and CSS section for the DevConf 2026 landing page named **“Build After Dark.”** It should promote a 24-hour developer hackathon held after the conference talks. Use a dark navy and electric-blue technology style that visually fits a clean developer conference website. Include a clear title, short meaningful description, prominent call-to-action button, three compact statistics, and a simple three-step timeline. Use only semantic HTML5 and CSS3 with Flexbox or CSS Grid—no JavaScript, no frameworks, and no filler content. Keep the code beginner-friendly and accessible.
