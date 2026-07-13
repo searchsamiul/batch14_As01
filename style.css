@@ -219,3 +219,130 @@ body {
   font-size: 7px;
 }
 
+/* ---------- Ticket section ---------- */
+.tickets {
+  padding: 0 0 104px;
+}
+
+.content-pricing {
+  width: 85%;
+  max-width: 626px;
+  margin: auto;
+}
+
+.tickets h2 {
+  color: #102237;
+  font-size: 29px;
+}
+
+.subtitle {
+  margin: 8px 0 27px;
+  color: #777f8b;
+  font-size: 9px;
+  text-align: center;
+}
+
+.pricing-grid {
+  display: flex;
+  gap: 11px;
+}
+
+.price-card {
+  flex: 1;
+  min-height: 283px;
+  padding: 18px 15px;
+  border: 1px solid #e7eaf0;
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.plan {
+  color: #77808a;
+  font-size: 7px;
+  font-weight: 700;
+}
+
+.price-card h3 {
+  margin: 2px 0 0;
+  color: #112235;
+  font-size: 26px;
+  line-height: 1;
+  letter-spacing: -1.1px;
+}
+
+.price-card sup {
+  font-size: 14px;
+  vertical-align: 8px;
+}
+
+.per {
+  height: 16px;
+  margin: 1px 0 0;
+  color: #89919b;
+  font-size: 7px;
+}
+
+.price-card hr {
+  margin: 0 0 11px;
+  border: 0;
+  border-top: 1px solid #edf0f3;
+}
+
+.price-card ul {
+  min-height: 116px;
+  margin: 0;
+  padding: 0;
+  color: #616c78;
+  font-size: 7px;
+  line-height: 18px;
+  list-style: none;
+}
+
+.price-card li::before {
+  margin-right: 8px;
+  color: #2464ef;
+  font-size: 10px;
+  content: '•';
+}
+
+.price-card .btn {
+  width: 100%;
+  height: 25px;
+  font-size: 8px;
+}
+
+.btn-outline {
+  border-color: #6994ff;
+  background: #ffffff;
+  color: #2460e9;
+}
+
+.dark-outline {
+  border-color: #627080;
+  color: #253443;
+}
+
+.pro {
+  border-color: #112438;
+  background: #112438;
+  color: #ffffff;
+}
+
+.pro .plan,
+.pro .per,
+.pro ul {
+  color: #c8d1dc;
+}
+
+.pro h3 {
+  color: #ffffff;
+}
+
+.pro hr {
+  border-color: #254058;
+}
+
+.team {
+  background: #fafbfc;
+}
+
