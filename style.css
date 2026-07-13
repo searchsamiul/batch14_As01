@@ -346,3 +346,127 @@ body {
   background: #fafbfc;
 }
 
+/* ---------- Build After Dark hackathon section ---------- */
+.hackathon {
+  padding: 0 0 95px;
+}
+
+.hackathon-container {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 45px;
+  width: 90%;
+  max-width: 960px;
+  margin: auto;
+  padding: 46px;
+  border-radius: 10px;
+  background: linear-gradient(125deg, #0b1d32 0%, #132d4b 62%, #1b4c9b 100%);
+  color: #ffffff;
+}
+
+.section-label {
+  margin: 0 0 12px;
+  color: #8db5ff;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+}
+
+.hackathon-intro h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 38px;
+  line-height: 1;
+  letter-spacing: -1.8px;
+}
+
+.hackathon-description {
+  margin: 17px 0 24px;
+  color: #c7d8f0;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.hackathon-button {
+  width: 154px;
+  height: 37px;
+  background: #ffffff;
+  color: #164dc6;
+  font-size: 10px;
+}
+
+.hackathon-content {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.hackathon-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.stat-card {
+  padding: 13px 10px;
+  border: 1px solid rgba(190, 215, 255, 0.22);
+  border-radius: 5px;
+  background: rgba(3, 12, 28, 0.22);
+}
+
+.stat-card strong {
+  display: block;
+  color: #ffffff;
+  font-size: 19px;
+  line-height: 1;
+  letter-spacing: -0.8px;
+}
+
+.stat-card span {
+  display: block;
+  margin-top: 5px;
+  color: #a9c4eb;
+  font-size: 8px;
+}
+
+.timeline-card {
+  padding: 17px 18px 7px;
+  border-radius: 5px;
+  background: #ffffff;
+  color: #0d2035;
+}
+
+.timeline-title {
+  margin: 0 0 10px;
+  color: #2860ed;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 55px 1fr;
+  gap: 12px;
+  padding: 8px 0;
+  border-top: 1px solid #e8eef8;
+}
+
+.time {
+  color: #2458cb;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.timeline-item strong {
+  display: block;
+  color: #14263b;
+  font-size: 10px;
+}
+
+.timeline-item p {
+  margin: 2px 0 0;
+  color: #697687;
+  font-size: 8px;
+}
+
